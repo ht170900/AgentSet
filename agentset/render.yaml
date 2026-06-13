@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: agentforge-api
+    env: python
+    region: oregon
+    plan: free                          # Free tier on Render
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: ENVIRONMENT
+        value: production
+      # Add your API keys in the Render dashboard (Environment tab)
+      # Never commit real keys to git!

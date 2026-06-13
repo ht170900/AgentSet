@@ -1,0 +1,10 @@
+agentset-frontend/node_modules/
+agentset-frontend/.next/
+agentset-frontend/.env.local
+agentset-frontend/tsconfig.tsbuildinfo
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
